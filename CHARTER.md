@@ -157,6 +157,71 @@ Support for projects with demonstrated impact, maturity, and strategic alignment
 - **Ecosystem Pipeline Lead:** intake, readiness reviews, mentorship coordination, TAC interfacing
 - **Community & Events Lead:** academic workshop, conference presence, travel grants, recognition, blog posts and survey
 
+### Membership and Participation
+
+Participation in the working group is open to anyone, regardless of their affiliation or their organization's membership status with the PyTorch Foundation.
+
+Members are encouraged to contribute through activities such as:
+
+- Participating in working group meetings and GitHub discussions
+- Creating, reviewing, and contributing to issues and pull requests
+- Leading or contributing to working group initiatives and deliverables
+
+Contributions may be made synchronously or asynchronously. Meeting attendance is not a prerequisite for participation or recognition as an active contributor.
+
+### Chair and Co-Chair Responsibilities and Terms
+
+The Chair and Co-Chairs are responsible for:
+
+- Coordinating working group activities and facilitating discussions
+- Setting meeting agendas and tracking action items
+- Supporting contributors and coordinating work across initiatives
+- Ensuring alignment with the working group's charter, goals, and approved budget
+- Facilitating decision-making and documenting outcomes
+- Reporting progress to the TAC and other relevant PyTorch Foundation governing bodies
+
+The Chair serves as the primary liaison between the working group, the PyTorch Foundation, and relevant Linux Foundation resources.
+
+The Chair and Co-Chairs serve renewable two-year terms, beginning on January 1 of the first year and ending on December 31 of the second year.
+
+At the end of each term, the working group will review existing appointments and invite nominations from active contributors.
+
+Candidates may self-nominate or be nominated by other members. Appointments and renewals are made by consensus among voting members.
+
+A Chair or Co-Chair may step down at any time by notifying the working group and PyTorch Foundation staff.
+
+### Voting Membership
+
+Initially, voting membership will consist of the Chair and Co-Chairs.
+
+Voting membership may be extended to active contributors who demonstrate consistent participation and meaningful contributions to the working group's objectives throughout a calendar year.
+
+Contributions may include participation in GitHub discussions, issues, pull requests, working group initiatives, and deliverables. Meeting attendance alone does not determine voting eligibility.
+
+Voting membership will be reviewed annually by existing voting members, and the list of voting members will be maintained in the working group's GitHub repository.
+
+### Decision-Making and Voting
+
+The working group operates through open discussion and seeks consensus wherever possible. All participants are encouraged to provide input on proposals and decisions.
+
+Decisions requiring a formal vote include:
+
+- Allocation and prioritization of working group funds
+- Changes to working group governance and voting membership
+- Significant changes to working group priorities or deliverables
+- Other matters where consensus cannot be reached
+
+When a formal vote is required:
+
+- Each voting member has one vote.
+- Voting is conducted through GitVote in the working group's GitHub repository.
+- Voting remains open for at least seven calendar days.
+- A quorum requires participation from a majority of voting members.
+- Decisions require a simple majority of votes cast, excluding abstentions.
+- In the event of a tie, the proposal will be revisited for further discussion.
+
+Voting outcomes are recorded in the working group's GitHub repository using GitVote.
+
 ### Operating cadence
 
 - Monthly Working Group meetings (public)
