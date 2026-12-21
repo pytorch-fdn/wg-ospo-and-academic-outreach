@@ -1,0 +1,65 @@
+name: Share an academic project
+description: Tell the working group how your project connects to the PyTorch ecosystem and what support would help.
+title: "[Academic Project] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Add your project name to the issue title. Early-stage projects are welcome.
+
+        The OSPO and Academic Outreach Working Group will review your submission and follow up in this issue. Sharing a project does not guarantee publication, a conference slot or acceptance into a program.
+
+        **This issue is public.** Share only public links and information.
+  - type: input
+    id: team
+    attributes:
+      label: Who is behind the project?
+      description: Include your university, lab or academic community and a GitHub handle for follow-up.
+      placeholder: "Example University, AI Systems Lab (@maintainer)"
+    validations:
+      required: true
+  - type: input
+    id: project_link
+    attributes:
+      label: Where can we explore the project?
+      description: Share the repository if public. A project page, paper or demo also works.
+      placeholder: https://github.com/org/project
+    validations:
+      required: true
+  - type: textarea
+    id: overview
+    attributes:
+      label: What does your project do and who is it for?
+      description: In two or three sentences, describe the problem, who benefits and what works today.
+    validations:
+      required: true
+  - type: textarea
+    id: ecosystem
+    attributes:
+      label: How does your project connect to the PyTorch ecosystem?
+      description: |
+        Name the project or tool you use, extend or plan to integrate with, such as PyTorch, vLLM, Ray or DeepSpeed.
+        Give one concrete example of what someone in the community could do with your work. Distinguish what works today from what you plan to build.
+      placeholder: Our library lets researchers load sparse datasets directly into a PyTorch DataLoader. We have a working example for single-GPU training.
+    validations:
+      required: true
+  - type: dropdown
+    id: interests
+    attributes:
+      label: How could the working group help?
+      multiple: true
+      description: Select all that apply.
+      options:
+        - Feature our work in a PyTorch blog post
+        - Present a talk, poster or demo at a PyTorch conference or academic workshop
+        - Connect with maintainers or potential collaborators
+        - Get mentoring on open sourcing or sustaining the project
+        - Explore joining the PyTorch Ecosystem
+        - Other or unsure, we would like guidance
+    validations:
+      required: true
+  - type: textarea
+    id: next_step
+    attributes:
+      label: What would be a useful next step for your team?
+      description: Optional. Share a talk idea, a specific challenge or a link to a demo that would help us review your project.
