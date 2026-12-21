@@ -13,15 +13,39 @@ This repository supports the PyTorch Foundation OSPO and Academic Outreach Worki
 
 The working group charter defines the mission, goals, scope, operating model, deliverables, and success criteria for this effort. [Read the Charter](./CHARTER.md) to learn about the expected goals, roles, deliverables, workflow, and operating model.
 
-## Chairs and Co-Chairs
+## Governance and Participation
 
-Chair and co-chairs are responsible for coordinating and running the working group, including setting meeting agendas, facilitating discussions, tracking action items, and helping ensure progress against the group’s goals and deliverables. For more information, please visit [chair documentation](./roles/README.md)
+The working group is open to anyone interested in contributing to its mission, regardless of their affiliation or their organization's membership status with the PyTorch Foundation.
+
+Members can contribute by joining meetings, participating in GitHub discussions, working on issues and pull requests, or contributing to working group initiatives and deliverables.
+
+We welcome both synchronous and asynchronous contributions. Meeting attendance is not required to contribute.
+
+### Chairs and Co-Chairs
+
+The Chair and Co-Chairs coordinate working group activities, facilitate discussions, track progress, and ensure alignment with the working group's goals and approved budget.
+
+The Chair and Co-Chairs serve renewable two-year terms beginning on January 1 of the first year.
 
 | Name | Title | Organization | Status |
 | --- | --- | --- | --- |
-| George Chellapa | Chair |  Nvidia | Active |
-| Sumantro Mukherjee| Co-Chair | RedHat | Active |
-| Ana Jimenez | Co-Chair | Linux Foundation | Active | 
+| George Chellapa | Chair | NVIDIA | Active |
+| Sumantro Mukherjee | Co-Chair | Red Hat | Active |
+| Ana Jimenez | Co-Chair | Linux Foundation | Active |
+
+Learn more about [Chair and Co-Chair responsibilities](./roles/README.md).
+
+### Decision-Making and Voting
+
+The working group seeks consensus through open discussion and encourages input from all participants.
+
+Initially, the Chair and Co-Chairs serve as voting members.
+
+Voting membership may be extended to active contributors who demonstrate consistent participation and meaningful contributions throughout a calendar year. Voting membership is reviewed annually.
+
+Formal votes are conducted and recorded through GitVote in the working group's GitHub repository.
+
+For more information, see the [Governance and Stakeholders section of the Charter](./CHARTER.md#6-governance-and-stakeholders).
 
 ## Goals
 
